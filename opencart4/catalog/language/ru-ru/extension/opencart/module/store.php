@@ -1,0 +1,5 @@
+<?php
+// LiveOpencart Russian language.
+$_['heading_title'] = 'Выберите магазин';
+$_['text_default'] = 'Основной';
+$_['text_store'] = 'Пожалуйста, выберите магазин, который хотите посетить.';

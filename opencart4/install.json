@@ -1,0 +1,8 @@
+{
+  "name": "LiveOpencart Russian Language",
+  "description": "Русский язык для админки, витрины и штатных расширений OpenCart 4.0.2.x и 4.1.x. Основан на переводе OCStore-LiveOpencart для OpenCart 3; дополнен новыми строками OpenCart 4.",
+  "code": "live_russian",
+  "version": "1.0",
+  "author": "liveopencart.ru",
+  "link": "https://liveopencart.ru"
+}

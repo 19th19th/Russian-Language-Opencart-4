@@ -1,0 +1,34 @@
+<?php
+// LiveOpencart Russian language.
+$_['text_search'] = 'Поиск';
+$_['text_brand'] = 'Производитель';
+$_['text_manufacturer'] = 'Производитель:';
+$_['text_model'] = 'Код Товара:';
+$_['text_reward'] = 'Бонусные баллы:';
+$_['text_points'] = 'Цена в бонусных баллах:';
+$_['text_stock'] = 'Наличие:';
+$_['text_instock'] = 'В наличии';
+$_['text_tax'] = 'Без НДС:';
+$_['text_discount'] = ' или больше ';
+$_['text_option'] = 'Доступные варианты';
+$_['text_minimum'] = 'Минимальное количество заказа этого товара %s';
+$_['text_reviews'] = '%s отзывов';
+$_['text_write'] = 'Написать отзыв';
+$_['text_login'] = 'Пожалуйста <a href="%s">авторизируйтесь</a> или <a href="%s">создайте учетную запись</a> перед тем как написать отзыв';
+$_['text_related'] = 'Рекомендуемые товары';
+$_['text_tags'] = 'Теги:';
+$_['text_error'] = 'Товар не найден!';
+$_['text_subscription'] = 'Подписка';
+$_['text_subscription_trial'] = 'Стоимость: %s; Периодичность: %d %s; Кол-во платежей: %d;  Далее,  ';
+$_['text_subscription_duration'] = 'Стоимость: %s; Периодичность: %d %s; Кол-во платежей: %d';
+$_['text_subscription_cancel'] = '%s каждые %d %s до отмены';
+$_['text_day'] = 'День';
+$_['text_week'] = 'Неделя';
+$_['text_semi_month'] = 'Полмесяца';
+$_['text_month'] = 'Месяц';
+$_['text_year'] = 'Год';
+$_['entry_qty'] = 'Кол-во';
+$_['entry_rating'] = 'Рейтинг';
+$_['tab_description'] = 'Описание';
+$_['tab_attribute'] = 'Характеристики';
+$_['tab_review'] = 'Отзывов (%s)';

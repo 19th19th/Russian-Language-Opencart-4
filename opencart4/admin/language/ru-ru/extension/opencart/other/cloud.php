@@ -1,0 +1,2 @@
+<?php
+// LiveOpencart Russian language.

@@ -1,0 +1,16 @@
+<?php
+// LiveOpencart Russian language.
+$_['heading_title'] = 'Аналитика продаж';
+$_['text_extension'] = 'Панель состояния';
+$_['text_success'] = 'Настройки успешно изменены!';
+$_['text_edit'] = 'Редактирование';
+$_['text_order'] = 'Заказы';
+$_['text_customer'] = 'Покупатели';
+$_['text_day'] = 'Сегодня';
+$_['text_week'] = 'Неделя';
+$_['text_month'] = 'Месяц';
+$_['text_year'] = 'Год';
+$_['entry_status'] = 'Статус';
+$_['entry_sort_order'] = 'Порядок сортировки';
+$_['entry_width'] = 'Ширина';
+$_['error_permission'] = 'У вас недостаточно прав для внесения изменений!';

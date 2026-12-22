@@ -1,0 +1,283 @@
+{
+  "order_status": [
+    {
+      "english": "Processing",
+      "values": {
+        "name": "В обработке"
+      }
+    },
+    {
+      "english": "Shipped",
+      "values": {
+        "name": "Доставлено"
+      }
+    },
+    {
+      "english": "Canceled",
+      "values": {
+        "name": "Отменено"
+      }
+    },
+    {
+      "english": "Complete",
+      "values": {
+        "name": "Сделка завершена"
+      }
+    },
+    {
+      "english": "Denied",
+      "values": {
+        "name": "Возврат"
+      }
+    },
+    {
+      "english": "Canceled Reversal",
+      "values": {
+        "name": "Отмена и аннулирование"
+      }
+    },
+    {
+      "english": "Failed",
+      "values": {
+        "name": "Неудавшийся"
+      }
+    },
+    {
+      "english": "Refunded",
+      "values": {
+        "name": "Возмещенный"
+      }
+    },
+    {
+      "english": "Reversed",
+      "values": {
+        "name": "Полностью измененный"
+      }
+    },
+    {
+      "english": "Chargeback",
+      "values": {
+        "name": "Полный возврат"
+      }
+    },
+    {
+      "english": "Pending",
+      "values": {
+        "name": "Ожидание"
+      }
+    },
+    {
+      "english": "Processed",
+      "values": {
+        "name": "Обработано"
+      }
+    },
+    {
+      "english": "Expired",
+      "values": {
+        "name": "Истекло"
+      }
+    },
+    {
+      "english": "Voided",
+      "values": {
+        "name": "Анулированный"
+      }
+    }
+  ],
+  "stock_status": [
+    {
+      "english": "In Stock",
+      "values": {
+        "name": "В наличии"
+      }
+    },
+    {
+      "english": "Pre-Order",
+      "values": {
+        "name": "Предзаказ"
+      }
+    },
+    {
+      "english": "Out Of Stock",
+      "values": {
+        "name": "Нет в наличии"
+      }
+    },
+    {
+      "english": "2-3 Days",
+      "values": {
+        "name": "Ожидание 2-3 дня"
+      }
+    }
+  ],
+  "return_action": [
+    {
+      "english": "Refunded",
+      "values": {
+        "name": "Возмещенный"
+      }
+    },
+    {
+      "english": "Credit Issued",
+      "values": {
+        "name": "Возврат средств"
+      }
+    },
+    {
+      "english": "Replacement Sent",
+      "values": {
+        "name": "Отправлена замена"
+      }
+    }
+  ],
+  "return_reason": [
+    {
+      "english": "Dead On Arrival",
+      "values": {
+        "name": "Получен неисправным (сломанным)"
+      }
+    },
+    {
+      "english": "Received Wrong Item",
+      "values": {
+        "name": "Получен не тот (ошибочный) товар"
+      }
+    },
+    {
+      "english": "Order Error",
+      "values": {
+        "name": "Заказан по ошибке"
+      }
+    },
+    {
+      "english": "Faulty, please supply details",
+      "values": {
+        "name": "Неисправен, пожалуйста укажите/приложите подробности"
+      }
+    },
+    {
+      "english": "Other, please supply details",
+      "values": {
+        "name": "Другое (другая причина), пожалуйста укажите/приложите подробности"
+      }
+    }
+  ],
+  "return_status": [
+    {
+      "english": "Pending",
+      "values": {
+        "name": "В ожидании"
+      }
+    },
+    {
+      "english": "Complete",
+      "values": {
+        "name": "Выполнен"
+      }
+    },
+    {
+      "english": "Awaiting Products",
+      "values": {
+        "name": "Ожидание товара"
+      }
+    }
+  ],
+  "length_class_description": [
+    {
+      "english": "Centimeter",
+      "values": {
+        "title": "Сантиметр",
+        "unit": "см"
+      }
+    },
+    {
+      "english": "Millimeter",
+      "values": {
+        "title": "Миллиметр",
+        "unit": "мм"
+      }
+    },
+    {
+      "english": "Inch",
+      "values": {
+        "title": "Дюйм",
+        "unit": "in"
+      }
+    }
+  ],
+  "weight_class_description": [
+    {
+      "english": "Kilogram",
+      "values": {
+        "title": "Килограммы",
+        "unit": "кг"
+      }
+    },
+    {
+      "english": "Gram",
+      "values": {
+        "title": "Граммы",
+        "unit": "г"
+      }
+    },
+    {
+      "english": "Pound",
+      "values": {
+        "title": "Фунты",
+        "unit": "lb"
+      }
+    },
+    {
+      "english": "Ounce",
+      "values": {
+        "title": "Унции",
+        "unit": "oz"
+      }
+    }
+  ],
+  "subscription_status": [
+    {
+      "english": "Pending",
+      "values": {
+        "name": "Ожидание"
+      }
+    },
+    {
+      "english": "Active",
+      "values": {
+        "name": "Активна"
+      }
+    },
+    {
+      "english": "Expired",
+      "values": {
+        "name": "Истекла"
+      }
+    },
+    {
+      "english": "Suspended",
+      "values": {
+        "name": "Приостановлена"
+      }
+    },
+    {
+      "english": "Cancelled",
+      "values": {
+        "name": "Отменена"
+      }
+    },
+    {
+      "english": "Failed",
+      "values": {
+        "name": "Ошибка"
+      }
+    },
+    {
+      "english": "Denied",
+      "values": {
+        "name": "Отклонена"
+      }
+    }
+  ]
+}

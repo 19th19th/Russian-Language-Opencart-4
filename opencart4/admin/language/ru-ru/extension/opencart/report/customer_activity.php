@@ -1,0 +1,34 @@
+<?php
+// LiveOpencart Russian language.
+$_['heading_title'] = 'Отчет активности покупателей';
+$_['text_extension'] = 'Отчёты';
+$_['text_edit'] = 'Редактирование';
+$_['text_success'] = 'Настройки отчёта по активности покупателей изменены!';
+$_['text_filter'] = 'Фильтр';
+$_['text_activity_register'] = '<a href="customer_id=%d">%s</a> - зарегистрирован новый покупатель';
+$_['text_activity_edit'] = '<a href="customer_id=%d">%s</a> - обновлена информация аккаунта.';
+$_['text_activity_password'] = '<a href="customer_id=%d">%s</a> - обновлен пароль.';
+$_['text_activity_reset'] = '<a href="customer_id=%d">%s</a> - сброшен пароль учетной записи.';
+$_['text_activity_login'] = '<a href="customer_id=%d">%s</a> - выполнен вход.';
+$_['text_activity_forgotten'] = '<a href="customer_id=%d">%s</a> - запрос нового пароля.';
+$_['text_activity_address_add'] = '<a href="customer_id=%d">%s</a> - добавлен новый адрес.';
+$_['text_activity_address_edit'] = '<a href="customer_id=%d">%s</a> - обновлены адреса.';
+$_['text_activity_address_delete'] = '<a href="customer_id=%d">%s</a> - удален один из адресов.';
+$_['text_activity_return_account'] = '<a href="customer_id=%d">%s</a> оформил возврат товара.';
+$_['text_activity_return_guest'] = '%s - запрошен возврат товара.';
+$_['text_activity_order_account'] = '<a href="customer_id=%d">%s</a> создал <a href="order_id=%d">новый заказ</a>.';
+$_['text_activity_order_guest'] = '%s <a href="order_id=%d"> - создал новый заказ</a>.';
+$_['text_activity_affiliate_add'] = '<a href="customer_id=%d">%s</a> зарегистрировал партнёрскую учётную запись.';
+$_['text_activity_affiliate_edit'] = '<a href="customer_id=%d">%s</a> - зарегистрирован новый аккаунт.';
+$_['text_activity_transaction'] = '<a href="customer_id=%d">%s</a> - получена комиссия за <a href="order_id=%d">заказ</a>.';
+$_['column_customer'] = 'Покупатель';
+$_['column_comment'] = 'Комментарий';
+$_['column_ip'] = 'IP';
+$_['column_date_added'] = 'Дата добавления';
+$_['entry_customer'] = 'Покупатель';
+$_['entry_ip'] = 'IP';
+$_['entry_date_start'] = 'Дата начала';
+$_['entry_date_end'] = 'Дата окончания';
+$_['entry_status'] = 'Статус';
+$_['entry_sort_order'] = 'Сортировка';
+$_['error_permission'] = 'Внимание: у вас нет прав для изменения отчёта по активности покупателей!';

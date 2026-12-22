@@ -1,0 +1,63 @@
+# Local work, downloaded OpenCart cores and test databases
+/work/
+/build/
+/runtime/
+/tmp/
+/temp/
+/backups/
+/tests/
+/data/
+/tools/
+
+# Dependencies and caches
+node_modules/
+/vendor/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.coverage
+coverage/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.local
+
+# Local Markdown documentation
+*.[mM][dD]
+
+# Editor and operating-system files
+/.idea/
+/.vscode/
+*.code-workspace
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# Logs and temporary copies
+*.log
+*.pid
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.rej
+
+# Keep the distributable installer; ignore downloaded and backup archives
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+!/dist/opencart-4/live_russian.ocmod.zip
